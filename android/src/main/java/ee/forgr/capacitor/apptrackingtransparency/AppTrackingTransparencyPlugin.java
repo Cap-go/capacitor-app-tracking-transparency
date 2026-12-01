@@ -16,7 +16,7 @@ import com.getcapacitor.annotation.CapacitorPlugin;
 @CapacitorPlugin(name = "AppTrackingTransparency")
 public class AppTrackingTransparencyPlugin extends Plugin {
 
-    private final String pluginVersion = "8.1.23";
+    private final String pluginVersion = "9.0.0";
 
     /**
      * Returns the current tracking authorization status.
