@@ -1,0 +1,20 @@
+{
+  "selfRepo": "Cap-go/capacitor-app-tracking-transparency",
+  "selfPlugin": "@capgo/capacitor-app-tracking-transparency",
+  "peers": [
+    {
+      "peerRepo": "Cap-go/capacitor-permissions",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-permissions",
+      "role": "subset",
+      "sharedScope": [
+        "iOS App Tracking Transparency (ATTrackingManager) status check and authorization request"
+      ],
+      "outOfScope": [
+        "All non-ATT device permissions (camera, location, contacts, calendar, etc.)"
+      ],
+      "lastReviewedPeerSha": "3e5a7d5e810074f2d33157af9f6b108e2d4a5475",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    }
+  ]
+}

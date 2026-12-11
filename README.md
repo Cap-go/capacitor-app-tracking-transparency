@@ -131,6 +131,22 @@ Returns `authorized` status on Web for development purposes and transparent cros
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Need more features? Full-suite Capgo plugins
+
+This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
+
+- [`@capgo/capacitor-permissions`](https://github.com/Cap-go/capacitor-permissions) ([docs](https://capgo.app/docs/plugins/permissions/)) — Need more than Checking and requesting iOS App Tracking Transparency (ATT) authorization (`appTrackingTransparency` in `permissions` vs `getStatus`/`requestPermission` in `app-tracking-transparency`)? `@capgo/capacitor-permissions` includes this plus Unified checking/requesting for 20+ iOS & Android permissions, batch `checkMultiple`/`requestMultiple`, `shouldShowRationale`, `requestPreciseLocation`, and `openSettings`.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-admob`](https://github.com/Cap-go/capacitor-admob) ([docs](https://capgo.app/docs/plugins/admob/)) — `capacitor-admob` bundles iOS ATT helpers (`trackingAuthorizationStatus`/`requestTrackingAuthorization`) alongside full AdMob ads; use `capacitor-app-tracking-transparency` for standalone ATT without AdMob.
+- [`@capgo/capacitor-facebook-analytics`](https://github.com/Cap-go/capacitor-facebook-analytics) ([docs](https://capgo.app/docs/plugins/facebook-analytics/)) — Request iOS ATT consent with `capacitor-app-tracking-transparency`, then pass the result to `capacitor-facebook-analytics` (`enableAdvertiserTracking`).
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`getStatus()`](#getstatus)
