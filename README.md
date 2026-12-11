@@ -129,8 +129,6 @@ App Tracking Transparency is an iOS-only framework. This plugin returns `authori
 
 Returns `authorized` status on Web for development purposes and transparent cross-platform usage.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -146,6 +144,8 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-facebook-analytics`](https://github.com/Cap-go/capacitor-facebook-analytics) ([docs](https://capgo.app/docs/plugins/facebook-analytics/)) — Request iOS ATT consent with `capacitor-app-tracking-transparency`, then pass the result to `capacitor-facebook-analytics` (`enableAdvertiserTracking`).
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
